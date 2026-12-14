@@ -2,8 +2,10 @@ package com.educenter.auth.entity;
 
 import com.educenter.user.entity.Role;
 import jakarta.persistence.*;
+import lombok.Getter;
 import org.springframework.web.bind.annotation.RestController;
 
+@Getter
 @Entity
 public class AuthUser {
 
@@ -16,5 +18,7 @@ public class AuthUser {
 
     @Enumerated(EnumType.STRING)
     private Role role;
+
+
 
 }
