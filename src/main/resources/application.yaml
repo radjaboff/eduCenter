@@ -1,3 +1,6 @@
+
+
+############ Datasource ################
 spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/postgres
@@ -8,7 +11,24 @@ spring:
     hibernate:
       ddl-auto: update
 
+#######################################
 
+
+############ Jwt ########################
 jwt:
   secret: 85bnrBcltyC84nOJYNw3hjaOsvJumJoEORwKfoPqg3c=
-  expiration: 1800000
+  access-expiration: 1800000
+  refresh-expiration: 2678400000
+
+############################################
+
+
+
+############## Origins ####################
+
+cors:
+  allowedOrigins: http://localhost:3000
+  allowedMethods: GET, POST, DELETE, PUT, OPTIONS
+  allowedHeaders: Authorization, Content-Type, Accept
+
+

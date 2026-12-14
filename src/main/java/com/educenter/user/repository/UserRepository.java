@@ -1,5 +1,10 @@
 package com.educenter.user.repository;
 
-/** User uchun baza so'rovlari. JpaRepository'dan meros oladi. */
-public interface UserRepository {
+import com.educenter.auth.entity.AuthUser;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.Optional;
+
+public interface UserRepository extends JpaRepository<AuthUser, Integer> {
+    Optional<AuthUser> findByUsername(String username);
 }
