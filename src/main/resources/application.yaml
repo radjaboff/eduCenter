@@ -1,3 +1,14 @@
 spring:
-  application:
-    name: educenter
+  datasource:
+    url: jdbc:postgresql://localhost:5432/postgres
+    username: postgres
+    password: 1111
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+
+jwt:
+  secret: 85bnrBcltyC84nOJYNw3hjaOsvJumJoEORwKfoPqg3c=
+  expiration: 1800000
