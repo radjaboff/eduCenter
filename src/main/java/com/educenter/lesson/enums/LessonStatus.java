@@ -1,6 +1,10 @@
 package com.educenter.lesson.enums;
 
 public enum LessonStatus {
-    TRUE,
-    FALSE,
+
+    ONGOING,
+    FINISHED,
+    CANCELED
+
+
 }

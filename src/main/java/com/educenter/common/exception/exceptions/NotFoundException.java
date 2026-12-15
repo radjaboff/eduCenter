@@ -1,4 +1,4 @@
-package com.educenter.common.exception;
+package com.educenter.common.exception.exceptions;
 
 /** Ma'lumot topilmaganda (404). */
 public class NotFoundException extends RuntimeException {

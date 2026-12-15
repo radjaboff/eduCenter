@@ -31,7 +31,7 @@ public class JwtFilter extends OncePerRequestFilter {
 
                 TokenData tokenData = jwtService.extractData(token);
 
-                var authority = List.of(new SimpleGrantedAuthority(tokenData.role()));
+                var authority = List.of(new SimpleGrantedAuthority( "ROLE_" + tokenData.role()));
 
                 var authenticationToken = new UsernamePasswordAuthenticationToken(tokenData.userId(), null, authority);
 

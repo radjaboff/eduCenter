@@ -1,4 +1,4 @@
-package com.educenter.common.exception;
+package com.educenter.common.exception.exceptions;
 
 /** Ziddiyat bo'lganda (409). */
 public class ConflictException extends RuntimeException {

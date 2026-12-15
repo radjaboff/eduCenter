@@ -1,5 +1,9 @@
 package com.educenter.lesson.dto;
 
 /** Dars: kiruvchi ma'lumot. */
-public class LessonRequest {
+public record LessonRequest(
+        String topic,
+        String body,
+        boolean started
+) {
 }

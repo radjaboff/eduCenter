@@ -1,5 +1,11 @@
 package com.educenter.lesson.dto;
 
+import com.educenter.lesson.entity.AttendanceStatus;
+
 /** Davomat: chiquvchi ma'lumot. */
-public class AttendanceResponse {
+public record AttendanceResponse(
+        Integer studentId,
+        Integer groupId,
+        AttendanceStatus status
+) {
 }
