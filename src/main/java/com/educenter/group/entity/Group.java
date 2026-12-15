@@ -38,7 +38,14 @@ public class Group {
     @Column(nullable = false, length = 100)
     private String name;
 
+    /** Har bir moduldagi darslar soni (standart 12, markazga qarab 8/12/20) */
+    @Column(name = "lessons_per_module", nullable = false)
+    @Builder.Default
+    private int lessonsPerModule = 12;
+
+    /** Joriy modul raqami */
     @Column(name = "current_module", nullable = false)
+    @Builder.Default
     private int currentModule = 1;
 
     /** Guruh holati */

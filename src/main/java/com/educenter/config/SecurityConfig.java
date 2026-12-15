@@ -48,6 +48,7 @@ public class SecurityConfig {
                     authorize
                             .requestMatchers("/api/admin**").hasAuthority("ROLE_ADMIN")
                             .requestMatchers("/error",
+                                    "/api/auth/**",
                                     "/swagger-ui/**",
                                     "/swagger-ui.html",
                                     "/v3/api-docs/**",

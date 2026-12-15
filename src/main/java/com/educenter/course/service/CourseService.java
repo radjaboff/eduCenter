@@ -1,7 +1,7 @@
 package com.educenter.course.service;
 
-import com.educenter.common.exception.ConflictException;
 import com.educenter.common.exception.ResourceNotFoundException;
+import com.educenter.common.exception.exceptions.ConflictException;
 import com.educenter.course.dto.CourseRequest;
 import com.educenter.course.dto.CourseResponse;
 import com.educenter.course.entity.Course;
@@ -21,7 +21,7 @@ public class CourseService {
     private final CourseMapper courseMapper;
 
     public CourseResponse create(CourseRequest request) {
-        if (courseRepository.existByNameIgnoreCase(request.name() ) ){
+        if (courseRepository.existsByNameIgnoreCase(request.name())) {
             throw new ConflictException("Bunday kurs Allaqachon mavjud");
         }
         Course saved =  courseRepository.save(courseMapper.toEntity(request));
