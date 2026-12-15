@@ -19,6 +19,7 @@ import java.util.List;
 @Builder
 public class Course extends BaseEntity {
 
+    public static Course builder;
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer id;
