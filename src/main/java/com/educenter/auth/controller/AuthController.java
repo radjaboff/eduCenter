@@ -3,19 +3,18 @@ package com.educenter.auth.controller;
 import com.educenter.auth.dto.LoginRequest;
 import com.educenter.auth.service.AuthService;
 import com.educenter.security.jwt.TokenResponse;
+import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequestMapping("/api/auth")
+@RequiredArgsConstructor
 public class AuthController {
 
 
     private final AuthService authService;
 
-    public AuthController(AuthService authService) {
-        this.authService = authService;
-    }
 
     @GetMapping("/refresh")
     public ResponseEntity<TokenResponse> refreshToken(@RequestParam("refreshToken") String refreshToken) {

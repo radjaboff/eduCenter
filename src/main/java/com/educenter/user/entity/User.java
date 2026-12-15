@@ -14,7 +14,7 @@ public class User extends BaseEntity {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;
+    private Integer id;
     /** Ism va familiya. */
     @Column(nullable = false, length = 100)
     private String fullName;

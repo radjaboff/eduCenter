@@ -1,7 +1,6 @@
 package com.educenter.auth.service;
 
 import com.educenter.auth.dto.LoginRequest;
-import com.educenter.auth.entity.AuthUser;
 import com.educenter.common.exception.exceptions.InvalidTokenException;
 import com.educenter.security.jwt.JwtService;
 import com.educenter.security.jwt.RefreshToken;
@@ -43,7 +42,7 @@ public class AuthService {
 
         authenticationManager.authenticate(authenticateToken);
 
-        AuthUser userByUsername = userService.getUserByUsername(request.username());
+        User userByUsername = userService.getUserByUsername(request.username());
 
         return issueToken(userByUsername);
     }
@@ -74,14 +73,14 @@ public class AuthService {
 
         token.setRevoked(true);
 
-        AuthUser userById = userService.getUserById(token.getUserId());
+        User userById = userService.getUserById(token.getUserId());
 
         return issueToken(userById);
 
     }
 
 
-    public TokenResponse issueToken(AuthUser user) {
+    public TokenResponse issueToken(User user) {
 
         String accessToken = jwtService.generateAccessToken(user);
         String refreshToken = jwtService.generateRefreshToken(user);

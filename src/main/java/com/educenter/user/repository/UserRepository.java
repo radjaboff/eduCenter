@@ -1,10 +1,10 @@
 package com.educenter.user.repository;
 
-import com.educenter.auth.entity.AuthUser;
+import com.educenter.user.entity.User;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;
 
-public interface UserRepository extends JpaRepository<AuthUser, Integer> {
-    Optional<AuthUser> findByUsername(String username);
+public interface UserRepository extends JpaRepository<User, Integer> {
+    Optional<User> findByUsername(String username);
 }

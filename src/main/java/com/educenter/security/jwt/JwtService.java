@@ -1,6 +1,6 @@
 package com.educenter.security.jwt;
 
-import com.educenter.auth.entity.AuthUser;
+import com.educenter.user.entity.User;
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.Jwts;
 import io.jsonwebtoken.io.Decoders;
@@ -32,7 +32,7 @@ public class JwtService {
     }
 
 
-    public String generateAccessToken(AuthUser user) {
+    public String generateAccessToken(User user) {
 
         Date now =  new Date();
 
@@ -47,8 +47,7 @@ public class JwtService {
                 .compact();
     }
 
-    public String generateRefreshToken(AuthUser user) {
-
+    public String generateRefreshToken(User user) {
         Date now =  new Date();
 
         return Jwts
