@@ -12,7 +12,7 @@ import java.util.List;
 @Configuration
 public class CorsConfig {
 
-    @Value("${cors.allowedOrigins}}")
+    @Value("${cors.allowedOrigins}")
     private List<String> allowedOrigins;
 
     @Value("${cors.allowedHeaders}")
