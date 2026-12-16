@@ -22,7 +22,7 @@ public class LessonController {
         this.lessonService = lessonService;
     }
 
-    @PreAuthorize("hasRole('ROLE_TEACHER')")
+    @PreAuthorize("hasRole('TEACHER')")
     @PostMapping("/start/{lessonId}")
     public ResponseEntity<Void> startLesson(
             @PathVariable Integer lessonId) {
@@ -31,7 +31,7 @@ public class LessonController {
     }
 
 
-    @PreAuthorize("hasRole('ROLE_TEACHER')")
+    @PreAuthorize("hasRole('TEACHER')")
     @PostMapping("interact/{lessonId}")
     public ResponseEntity<Void> lessonInteraction(@PathVariable Integer lessonId,
                                                   @RequestBody LessonStatus lessonStatus) {
